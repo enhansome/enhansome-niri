@@ -135,7 +135,7 @@
                 "open_issues": 0,
                 "owner": "Zerodya",
                 "repo": "wl-freeze",
-                "stars": 256,
+                "stars": 255,
                 "topics": [
                   "games",
                   "hyprland",
@@ -165,7 +165,7 @@
                 "open_issues": 10,
                 "owner": "Vigintillionn",
                 "repo": "niri-sidebar",
-                "stars": 193,
+                "stars": 192,
                 "topics": [
                   "niri",
                   "sidebar"
@@ -189,7 +189,7 @@
                 "open_issues": 0,
                 "owner": "gvolpe",
                 "repo": "niri-scratchpad",
-                "stars": 146,
+                "stars": 145,
                 "topics": [
                   "niri",
                   "scratchpad",
@@ -240,7 +240,7 @@
                 "open_issues": 0,
                 "owner": "probeldev",
                 "repo": "niri-float-sticky",
-                "stars": 122,
+                "stars": 123,
                 "topics": [
                   "niri"
                 ]
@@ -967,7 +967,7 @@
                 "open_issues": 4,
                 "owner": "srinivasr",
                 "repo": "nirimod",
-                "stars": 516,
+                "stars": 517,
                 "topics": [
                   "configurator",
                   "gui",
@@ -1160,7 +1160,7 @@
             "open_issues": 763,
             "owner": "Alexays",
             "repo": "Waybar",
-            "stars": 12212,
+            "stars": 12207,
             "topics": [
               "bar",
               "gtk",
@@ -1185,11 +1185,11 @@
             "id": 524500186,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-27T09:50:54Z",
-            "open_issues": 110,
+            "last_commit": "2026-11-28T14:52:26Z",
+            "open_issues": 108,
             "owner": "JakeStanger",
             "repo": "ironbar",
-            "stars": 1527,
+            "stars": 1529,
             "topics": [
               "bar",
               "desktop",
@@ -1219,8 +1219,8 @@
             "id": 662689471,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T18:12:41Z",
-            "open_issues": 58,
+            "last_commit": "2026-11-28T16:16:46Z",
+            "open_issues": 56,
             "owner": "MalpenZibo",
             "repo": "ashell",
             "stars": 1176,
@@ -1495,11 +1495,11 @@
             "id": 1017945204,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-27T16:59:27Z",
-            "open_issues": 564,
+            "last_commit": "2026-11-28T21:53:04Z",
+            "open_issues": 568,
             "owner": "noctalia-dev",
             "repo": "noctalia",
-            "stars": 12296,
+            "stars": 12312,
             "topics": [
               "hyprland",
               "linux",
@@ -1525,11 +1525,11 @@
             "id": 1017466877,
             "language": "QML",
             "license": "MIT",
-            "last_commit": "2026-11-27T18:22:00Z",
+            "last_commit": "2026-11-28T19:13:07Z",
             "open_issues": 415,
             "owner": "duxlabs-dev",
             "repo": "dux-shell",
-            "stars": 9236,
+            "stars": 9247,
             "topics": [
               "dwl",
               "go",
@@ -1558,7 +1558,7 @@
             "id": 1102221632,
             "language": "QML",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T09:32:35Z",
+            "last_commit": "2026-11-28T09:50:39Z",
             "open_issues": 5,
             "owner": "snowarch",
             "repo": "iNiR",
@@ -1696,21 +1696,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Custom UI shell for wayland compositors",
+            "description": "A desktop shell for Wayland compositors",
             "homepage": null,
             "id": 875312616,
-            "language": "JavaScript",
-            "license": null,
-            "last_commit": "2026-11-22T09:15:19Z",
-            "open_issues": 1,
+            "language": "Rust",
+            "license": "MIT",
+            "last_commit": "2026-11-28T11:25:06Z",
+            "open_issues": 0,
             "owner": "hashankur",
             "repo": "desktop-shell",
             "stars": 41,
             "topics": [
+              "amane",
               "niri",
-              "qml",
-              "qt",
-              "quickshell"
+              "rust",
+              "umbriel"
             ]
           },
           "first_seen": "2026-08-29T00:48:17.169Z"
@@ -1817,7 +1817,7 @@
             "open_issues": 172,
             "owner": "lxqt",
             "repo": "lxqt",
-            "stars": 1891,
+            "stars": 1892,
             "topics": [
               "desktop-environment",
               "linux",
@@ -1868,11 +1868,11 @@
             "id": 676934005,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T20:34:13Z",
-            "open_issues": 408,
+            "last_commit": "2026-11-28T08:49:26Z",
+            "open_issues": 407,
             "owner": "niri-wm",
             "repo": "niri",
-            "stars": 29303,
+            "stars": 29304,
             "topics": [
               "rust",
               "smithay",
@@ -1899,7 +1899,7 @@
             "open_issues": 13,
             "owner": "niri-wm",
             "repo": "awesome-niri",
-            "stars": 1594,
+            "stars": 1593,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1914,7 +1914,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:18:09.974Z",
+    "last_updated": "2026-11-28T22:38:33.708Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome list for niri related projects [Maintainer - @Vortriz]",
@@ -1926,7 +1926,7 @@
       "open_issues": 13,
       "owner": "niri-wm",
       "repo": "awesome-niri",
-      "stars": 1594,
+      "stars": 1593,
       "topics": [
         "awesome",
         "awesome-list",
